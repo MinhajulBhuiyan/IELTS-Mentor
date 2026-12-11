@@ -36,3 +36,10 @@ See the steps given in chat; short version:
 - Two Vercel projects from this one GitHub repo. Root Directory: `frontend` for `ielts-mentor-web`, `backend` for `ielts-mentor-api`.
 - API project env vars: `DATABASE_URL` (pooler string), `CORS_ORIGINS` (the web project's URL).
 - Web project env var: `NEXT_PUBLIC_API_URL` (the API project's URL).
+
+## Frontend map (Tailwind + App Router)
+- `app/(app)/…` pages with the sidebar: Dashboard, Listening, Reading, Writing, Speaking, Mock Tests, AI Tutor, Vocabulary, Grammar, Progress, Settings.
+- `app/(exam)/…` focused full-screen exam routes (no sidebar): `/listening/test/[id]`, `/reading/test/[id]`, `/writing/write/[promptId]`, `/speaking/session`, `/mock/run`.
+- `lib/api.ts` is the only code that talks to the backend (essays). `lib/services/*` are the places to plug in future AI endpoints.
+- `lib/content/*` holds the original demo tests, prompts, vocabulary and grammar.
+- Practice attempts, drafts, vocabulary and speaking sessions are stored in the browser (localStorage) until accounts exist.
