@@ -1,11 +1,17 @@
 .env
 .env.*
 !.env.example
+
+CLAUDE.md
+**/CLAUDE.md
+
 __pycache__/
 *.pyc
 .venv/
 .pytest_cache/
+
 node_modules/
 .next/
 .vercel/
+
 .DS_Store
